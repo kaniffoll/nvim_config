@@ -18,7 +18,7 @@ return {
 
 			java = { "google-java-format" },
 
-			sql = { "sleek" },
+			sql = { "pg_format" },
 		},
 	},
 	config = function(_, opts)
