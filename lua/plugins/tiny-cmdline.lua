@@ -6,9 +6,6 @@ return {
 	"rachartier/tiny-cmdline.nvim",
 	init = function()
 		vim.o.cmdheight = 0
-		vim.g.tiny_cmdline = {
-			width = { value = "70%" },
-		}
 
 		if #vim.api.nvim_list_uis() > 0 then
 			enable_ui2()
@@ -18,5 +15,12 @@ return {
 				callback = enable_ui2,
 			})
 		end
+	end,
+	config = function()
+		local tiny_cmdline = require("tiny-cmdline")
+		tiny_cmdline.setup({
+			width = { value = "70%" },
+			on_reposition = tiny_cmdline.adapters.blink,
+		})
 	end,
 }
