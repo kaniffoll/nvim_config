@@ -5,11 +5,11 @@ return {
 	config = function()
 		require("kanagawa").setup({
 			transparent = true,
-			theme = "dragon",
-			background = {
-				dark = "dragon",
-				light = "lotus",
-			},
+			-- theme = "dragon",
+			-- background = {
+			-- 	dark = "dragon",
+			-- 	light = "lotus",
+			-- },
 			overrides = function(colors)
 				local theme = colors.theme
 				return {
