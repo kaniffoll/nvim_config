@@ -1,4 +1,5 @@
 require("kanifol.remap")
 require("kanifol.set")
+require("kanifol.st")
 require("kanifol.lazy")
 require("kanifol.lsp")
