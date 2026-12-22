@@ -5,7 +5,6 @@ return {
 			"lua_ls",
 			"html",
 			"pylsp",
-			"jdtls",
 			"clangd",
 		},
 	},
