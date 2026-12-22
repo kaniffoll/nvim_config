@@ -27,6 +27,7 @@
   "tmux.nvim": { "branch": "main", "commit": "5971292e1322c1ae1c305bd6df58e6d1bf7527bb" },
   "trouble.nvim": { "branch": "main", "commit": "bd67efe408d4816e25e8491cc5ad4088e708a69a" },
   "vim-be-good": { "branch": "master", "commit": "0ae3de14eb8efc6effe7704b5e46495e91931cc5" },
+  "vimtex": { "branch": "master", "commit": "daf575db25140aea53506dd4df4bb184d267f509" },
   "visimatch.nvim": { "branch": "main", "commit": "c4bbb796122416d7848a4d521335de2c2f5aac3d" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" }
 }
