@@ -8,9 +8,6 @@ return {
 			"jdtls",
 			"clangd",
 		},
-		automatic_enable = {
-			exclude = { "kotlin_lsp" },
-		},
 	},
 	dependencies = {
 		{
